@@ -5,7 +5,7 @@
 
 ###Terminology
 * A utility is a class where every method is static and manipulates other objects.
-* A component has no purpose on it's own, but can me used by other classes.
+* A component has no purpose on it's own, but can be used by other classes.
 * A handler is a class that directly deals with entities
 * An entity is any class that extends JumboEntity.
 * A class refers to any interface, enum, class, or annotation.
