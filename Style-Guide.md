@@ -10,7 +10,7 @@
 * An entity is any class that extends JumboEntity.
 * A class refers to any interface, enum, class, or annotation.
 * The client is any programmer that uses Jumbo Engine.
-* The engine refers the the Jumbo Engine as a whole
+* The engine refers to the Jumbo Engine as a whole
 
 ###Git
 * Pushing a code change to the 'master' branch must have a version number and be marked in the changelog.
